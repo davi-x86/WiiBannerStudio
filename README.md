@@ -10,3 +10,5 @@ Desktop editor for creating and animating Nintendo Wii channel banners.
 
 > [!IMPORTANT]
 > The code is being written with Gemini.
+>
+> Check out [creatornote.txt](creatornote.txt) for more information.
